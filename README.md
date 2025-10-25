@@ -1,8 +1,8 @@
-# 🐙 Git and GitHub Command Guide
+#  Git and GitHub Command Guide
 
 This repository serves as a quick reference guide for the essential Git commands used for version control, covering local repository management, collaboration (remote), and feature development (branching/merging).
 
-## 🚀 Part 1: Initial Setup and Configuration
+##  Part 1: Initial Setup and Configuration
 
 | Command | Description |
 | :--- | :--- |
@@ -12,7 +12,7 @@ This repository serves as a quick reference guide for the essential Git commands
 
 ---
 
-## 🏗️ Part 2: Starting a Project (New Repository)
+##  Part 2: Starting a Project (New Repository)
 
 Use these commands when starting a project from scratch on your local machine.
 
@@ -26,7 +26,7 @@ Use these commands when starting a project from scratch on your local machine.
 
 ---
 
-## 📂 Part 3: Working on an Existing Project
+##  Part 3: Working on an Existing Project
 
 Use these commands when working with a repository that already exists on GitHub.
 
@@ -44,7 +44,7 @@ Use these commands when working with a repository that already exists on GitHub.
 
 ---
 
-## 🌳 Part 4: Branching and Merging (Feature Development)
+##  Part 4: Branching and Merging (Feature Development)
 
 Branching is essential for isolating new features or fixes from the stable code.
 
@@ -59,7 +59,7 @@ Branching is essential for isolating new features or fixes from the stable code.
 
 ---
 
-## ⏪ Part 5: Undoing Changes
+##  Part 5: Undoing Changes
 
 | Command | Description |
 | :--- | :--- |
